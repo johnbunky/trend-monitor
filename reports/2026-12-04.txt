@@ -1,0 +1,12 @@
+🎮 *Trend Monitor — 2026-12-04*
+
+🚀 Marble3: A lightweight TypeScript‑Three.js engine that runs natively in browsers—perfect for indie devs looking to ship 3D games without a heavyweight backend.  
+🎮 Chess67: A Zelda‑style adventure that teaches chess through gameplay, showing how narrative can make learning mechanics feel like fun.  
+🕹️ Godot Console Support: Godot now officially supports major consoles, giving free‑to‑play studios a viable path to cross‑platform releases.  
+🛠️ Xbox DevKit Hack: Convert any Xbox to a dev kit—opens console development to hobbyists without a formal studio.  
+💸 JetBrains Price Hike: Rising tool costs push indie teams to consider open‑source alternatives or bundle discounts.  
+🤖 Steam AI Policy: Valve’s confusing AI rule forces developers to rethink content creation tools and compliance.  
+🎯 Activision Methodical Acquisition: A big studio’s purchase of a small studio signals that niche talent can still land high‑profile projects.  
+👥 Activision QA Union Win: Unionized QA contracts show that better labor conditions are achievable, encouraging studios to adopt fairer practices.  
+
+Takeaway: The day highlights a shift toward accessible web and console tools, creative learning mechanics, and a growing awareness of fair labor and policy clarity in indie development.
