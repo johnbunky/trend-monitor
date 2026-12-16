@@ -1,0 +1,12 @@
+🎮 *Trend Monitor — 2026-12-16*
+
+Torii Defense proves Godot 4 can deliver kinetic satisfaction and minimal physics in a lane tower‑defense, showing indie devs that a lightweight engine can still feel punchy.  
+Calm Digital’s preschool app reminds us that soothing interfaces and simple, sensory‑friendly interactions are as marketable to parents as slick gameplay.  
+The December Free GameDev Assets Round‑Up gives us a fresh batch of free 3D and 2D packs, saving time on level design and asset polish.  
+Unity 7 Beta drops a new preview build with improved DOTS tooling, hinting at faster iteration for performance‑critical projects.  
+Phaser 4.3 “Arrakis” adds WebGL2 support and a revamped physics module, making browser‑based games smoother and more accessible.  
+Rahul Kohli’s harassment claim signals that toxic community feedback can derail creative collaboration, urging developers to foster respectful cultures.  
+The passing of accessibility advocate Thomas Westin is a stark reminder that inclusive design must remain a priority for every release.  
+007 First Light hitting 5 million copies shows that big‑budget titles can still dominate the market, but indie studios must focus on unique niches to stand out.  
+
+Takeaway: Today’s signals point to a continued push for engine flexibility, community responsibility, and resource efficiency—indie devs should double down on feel, inclusivity, and smart asset use.
