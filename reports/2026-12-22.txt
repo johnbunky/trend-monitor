@@ -1,0 +1,14 @@
+🎮 *Trend Monitor — 2026-12-22*
+
+🚀 **Top 8 Indie Signals Today**
+
+1️⃣ *Native C++ Games from TypeScript* – A developer showcases a C++ engine built on a TypeScript workflow, proving that you can keep a high‑level language for tooling while delivering native performance.  
+2️⃣ *FreeClimb VR* – A free VR speed‑run free‑climbing game that turns a simple mechanics loop into a kinetic, satisfying experience, showing how tight physics can drive replayability.  
+3️⃣ *Para po!* – A minimalist platformer that relies on precise, responsive controls and a single, iconic enemy, highlighting how game feel can compensate for limited content.  
+4️⃣ *Admin* – A puzzle/logic game where you play a detective unlocking computers, illustrating emergent storytelling through interactive UI puzzles.  
+5️⃣ *My New Tenant* – A quirky visual novel about a barn‑monster, demonstrating that unconventional premises can still attract a niche audience.  
+6️⃣ *This Magical Girl is a B⭐tch* – A visual novel that blends humor and darker themes, showing the power of strong character voice in narrative indie titles.  
+7️⃣ *Riba* – An interactive fiction about fishing grandma’s bones, a reminder that even the most off‑beat concepts can resonate if the writing is sharp.  
+8️⃣ *The Maze of Horror (Jam Submission)* – A jam‑born horror visual novel where player choices shape the maze’s dangers, underscoring the value of emergent storytelling in short runs.
+
+**Takeaway:** Today’s landscape favors tight game feel and kinetic satisfaction—whether through precise platforming, VR climbing, or responsive puzzle mechanics—while still valuing bold narrative experiments that can stand out with minimal polish.
