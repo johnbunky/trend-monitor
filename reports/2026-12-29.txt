@@ -1,0 +1,17 @@
+🎮 *Trend Monitor — 2026-12-29*
+
+🚀 **Hot Signal First** – “Monsieur No No” shows that you can create a polished arcade experience with zero art or sound assets, proving that gameplay juice can trump polish and that minimalism can still feel satisfying.  
+
+👾 **Game Feel & Mechanics** – Kernelvania turns the Linux kernel into a 101‑level 2D platformer, highlighting how niche technical themes can be turned into engaging, kinetic gameplay loops that keep players hooked.  
+
+🛠️ **Tools & Engines** – A 16‑year‑old built Conqueror, a full C++ engine with its own editor and language, reminding indie devs that age isn’t a barrier to creating powerful, custom tooling if you’re willing to dive deep.  
+
+💬 **Emergent Storytelling** – “My New Tenant” uses a quirky visual‑novel format to weave narrative around a monster‑seeking plot, showing that even low‑budget storytelling can feel fresh when the premise is offbeat.  
+
+📽️ **Marketing & Documentation** – The racing game documentary demonstrates that turning playtesting footage into a cinematic narrative can elevate a game’s perceived depth and help build an emotional connection with the audience.  
+
+⚙️ **Language & Systems** – Hen, a modern, safe systems language, signals a trend toward safer, more expressive codebases for game logic, encouraging devs to consider language choice as a core design decision.  
+
+🎁 **Asset Resources** – The upcoming bi‑monthly free asset giveaway from GameFromScratch signals that high‑quality, free assets are still a hot commodity, giving indie teams a chance to iterate quickly without breaking the bank.  
+
+🏠 **Community & Infrastructure** – The HN rant about communal parking rules hints at a growing interest in community‑driven governance, a concept that can inspire multiplayer or shared‑
